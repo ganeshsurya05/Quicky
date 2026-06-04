@@ -1,0 +1,162 @@
+/* TrackingPage.module.css */
+.page { padding-bottom:30px; }
+
+.header {
+  display:flex; align-items:center; justify-content:space-between;
+  padding:14px 16px; border-bottom:1px solid var(--border);
+  background:#fff; position:sticky; top:60px; z-index:10;
+}
+.backBtn {
+  background:none; border:none; font-size:14px; font-weight:700;
+  color:var(--primary); cursor:pointer; font-family:var(--font-display);
+}
+.title { font-family:var(--font-display); font-size:18px; font-weight:800; }
+
+/* Map */
+.mapArea {
+  background:linear-gradient(135deg,#DBEAFE 0%,#EFF6FF 60%,#DBEAFE 100%);
+  height:180px; position:relative; overflow:hidden;
+  border-bottom:1px solid var(--border);
+}
+.mapInner { position:absolute; inset:0; }
+
+/* Dotted road */
+.mapRoute {
+  position:absolute; top:50%; left:18%; right:18%;
+  height:3px; background:repeating-linear-gradient(90deg,
+    var(--primary) 0,var(--primary) 14px,transparent 14px,transparent 24px);
+  transform:translateY(-50%);
+}
+
+.shopPin, .destPin {
+  position:absolute; top:50%; font-size:28px;
+  transform:translateY(-50%);
+}
+.shopPin { left:14%; }
+.destPin { right:12%; }
+
+@keyframes driveAcross {
+  0%   { left:22%; }
+  100% { left:70%; }
+}
+.bikeWrap {
+  position:absolute; top:50%; transform:translateY(-60%);
+  animation:driveAcross 4s ease-in-out infinite alternate;
+}
+.bikePin { font-size:26px; display:block; }
+
+.etaBadge {
+  position:absolute; top:12px; right:12px;
+  background:#fff; border:1px solid var(--border);
+  border-radius:var(--r-full); padding:6px 14px;
+  font-size:13px; font-weight:800; font-family:var(--font-display);
+  box-shadow:var(--shadow-sm);
+}
+
+/* Steps */
+.stepsCard {
+  margin:16px; background:#fff;
+  border:1px solid var(--border); border-radius:var(--r-lg);
+  overflow:hidden;
+}
+.stepsHeader {
+  display:flex; justify-content:space-between; padding:14px 16px;
+  border-bottom:1px solid var(--border);
+}
+.orderId  { font-family:var(--font-display); font-size:14px; font-weight:800; color:var(--primary); }
+.orderDate{ font-size:12px; color:var(--text-3); font-weight:600; }
+
+.stepsList { padding:8px 16px; }
+.stepRow {
+  display:flex; align-items:flex-start; gap:14px;
+  position:relative; padding:8px 0;
+}
+.stepLeft { display:flex; flex-direction:column; align-items:center; flex-shrink:0; }
+.stepDot {
+  width:32px; height:32px; border-radius:50%;
+  display:flex; align-items:center; justify-content:center;
+  font-size:15px; border:2px solid transparent; flex-shrink:0;
+  transition:all 0.3s; position:relative; z-index:1;
+}
+.dotDone    { background:var(--green); color:#fff; border-color:var(--green); font-size:14px; }
+.dotActive  { background:var(--primary-light); border-color:var(--primary); animation:pulse-ring 2s infinite; }
+.dotPending { background:var(--bg); border-color:var(--border); }
+
+.connector {
+  width:2px; flex:1; min-height:24px; background:var(--border);
+  margin:2px 0; transition:background 0.3s;
+}
+.connDone { background:var(--green); }
+
+.stepText { flex:1; padding-top:6px; }
+.stepLabel { font-size:14px; font-weight:700; color:var(--text-3); }
+.stepLabelDone { color:var(--text); }
+.stepDesc  { font-size:12px; color:var(--text-3); margin-top:2px; }
+
+.activePulse {
+  position:absolute; right:0; top:12px;
+  width:10px; height:10px; border-radius:50%;
+  background:var(--primary); animation:pulse-ring 1.5s infinite;
+}
+
+/* Partner card */
+.partnerCard {
+  margin:0 16px 16px; background:#fff;
+  border:1px solid var(--border); border-radius:var(--r-lg);
+  padding:14px 16px; display:flex; align-items:center; gap:12px;
+}
+.partnerAvatar {
+  width:46px; height:46px; border-radius:14px;
+  background:var(--primary); color:#fff;
+  font-family:var(--font-display); font-size:20px; font-weight:800;
+  display:flex; align-items:center; justify-content:center; flex-shrink:0;
+}
+.partnerInfo { flex:1; }
+.partnerName { font-size:15px; font-weight:800; font-family:var(--font-display); }
+.partnerMeta { font-size:12px; color:var(--text-3); margin-top:2px; }
+.partnerActions { display:flex; gap:8px; }
+.callBtn, .msgBtn {
+  width:38px; height:38px; border-radius:12px; border:1px solid var(--border);
+  background:#fff; font-size:18px; cursor:pointer;
+  display:flex; align-items:center; justify-content:center;
+  text-decoration:none; transition:background 0.15s;
+}
+.callBtn:hover, .msgBtn:hover { background:var(--primary-light); }
+
+/* Order card */
+.orderCard {
+  margin:0 16px 16px; background:#fff;
+  border:1px solid var(--border); border-radius:var(--r-lg); overflow:hidden;
+}
+.orderCardTitle {
+  font-family:var(--font-display); font-size:14px; font-weight:800;
+  padding:12px 16px; border-bottom:1px solid var(--border);
+}
+.orderItemRow {
+  display:flex; align-items:center; gap:10px;
+  padding:10px 16px; border-bottom:0.5px solid var(--border);
+}
+.orderItemRow:last-of-type { border-bottom:none; }
+.orderItemEmoji { font-size:20px; }
+.orderItemName  { flex:1; font-size:13px; font-weight:600; }
+.orderItemPrice { font-family:var(--font-display); font-size:13px; font-weight:800; }
+.orderTotal {
+  display:flex; justify-content:space-between; padding:12px 16px;
+  border-top:1px solid var(--border);
+  font-family:var(--font-display); font-size:16px; font-weight:800;
+  background:var(--primary-light);
+}
+
+/* Rating */
+.rateCard {
+  margin:0 16px 16px; background:#fff;
+  border:1px solid var(--border); border-radius:var(--r-lg);
+  padding:20px 16px; text-align:center;
+}
+.rateTitle { font-family:var(--font-display); font-size:15px; font-weight:800; margin-bottom:12px; }
+.stars { display:flex; justify-content:center; gap:8px; }
+.star {
+  font-size:28px; background:none; border:none; cursor:pointer;
+  transition:transform 0.15s;
+}
+.star:hover { transform:scale(1.2); }

@@ -1,0 +1,127 @@
+/* HomePage.module.css */
+.page { padding-bottom: 20px; }
+
+/* Hero */
+.hero {
+  padding: 28px 20px 20px;
+  position: relative; overflow: hidden;
+  border-radius: 0 0 var(--r-xl) var(--r-xl);
+}
+.heroContent {
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+}
+.heroSub { font-size: 12px; color: rgba(255,255,255,0.8); font-weight: 600; margin-bottom: 6px; }
+.heroTitle {
+  font-family: var(--font-display); font-size: 24px; font-weight: 800;
+  color: #fff; margin-bottom: 4px; line-height: 1.2;
+}
+.heroPara { font-size: 13px; color: rgba(255,255,255,0.85); margin-bottom: 12px; }
+.deliveryChip {
+  display: inline-block;
+  background: rgba(255,255,255,0.22); color: #fff;
+  padding: 5px 14px; border-radius: var(--r-full);
+  font-size: 12px; font-weight: 700; font-family: var(--font-display);
+}
+.heroEmoji { font-size: 64px; opacity: 0.9; flex-shrink: 0; }
+
+.bannerDots {
+  display: flex; gap: 6px; justify-content: center; margin-top: 16px;
+}
+.dot {
+  width: 7px; height: 7px; border-radius: 50%;
+  background: rgba(255,255,255,0.4); border: none; cursor: pointer; padding: 0;
+  transition: all 0.2s;
+}
+.dotActive { background: #fff; width: 22px; border-radius: 4px; }
+
+/* Search */
+.searchWrap { padding: 16px 16px 0; }
+.searchBar {
+  position: relative; display: flex; align-items: center;
+}
+.searchBar input {
+  padding-left: 44px; padding-right: 36px;
+  border-radius: var(--r-xl); font-size: 14px;
+  background: #fff; border: 1.5px solid var(--border);
+}
+.searchBar input:focus { border-color: var(--primary); box-shadow: 0 0 0 3px rgba(37,99,235,0.1); }
+.searchIcon {
+  position: absolute; left: 14px; font-size: 16px; pointer-events: none;
+}
+.clearBtn {
+  position: absolute; right: 12px; background: none; border: none;
+  color: var(--text-3); font-size: 14px; cursor: pointer; padding: 4px;
+  border-radius: 50%; transition: background 0.15s;
+}
+.clearBtn:hover { background: var(--border); }
+
+/* Section */
+.section { padding: 20px 16px 0; }
+.sectionHeader { display: flex; align-items: center; justify-content: space-between; margin-bottom: 14px; }
+.sectionTitle {
+  font-family: var(--font-display); font-size: 17px; font-weight: 800; color: var(--text);
+}
+.seeAll {
+  background: none; border: none; color: var(--primary);
+  font-size: 13px; font-weight: 700; cursor: pointer;
+  font-family: var(--font-display);
+}
+.seeAll:hover { text-decoration: underline; }
+
+/* Category chips */
+.catRow {
+  display: flex; gap: 12px; overflow-x: auto; padding-bottom: 4px;
+  scrollbar-width: none; margin-bottom: 4px;
+}
+.catRow::-webkit-scrollbar { display: none; }
+.catChip {
+  flex-shrink: 0; display: flex; flex-direction: column; align-items: center; gap: 6px;
+  background: none; border: none; cursor: pointer; padding: 0;
+  transition: transform 0.18s;
+}
+.catChip:hover { transform: scale(1.06); }
+.catIcon {
+  width: 58px; height: 58px; border-radius: 18px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 26px; border: 2px solid transparent;
+  transition: border-color 0.18s, transform 0.18s;
+}
+.catActive .catIcon {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(37,99,235,0.12);
+}
+.catLabel {
+  font-size: 11px; font-weight: 700; color: var(--text-2);
+  font-family: var(--font-display);
+}
+.catActive .catLabel { color: var(--primary); }
+
+/* Products grid */
+.productsGrid {
+  display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px;
+}
+@media (min-width: 480px) {
+  .productsGrid { grid-template-columns: repeat(3, 1fr); }
+}
+@media (min-width: 768px) {
+  .productsGrid { grid-template-columns: repeat(4, 1fr); }
+}
+
+/* Empty state */
+.empty {
+  text-align: center; padding: 32px 20px;
+  color: var(--text-2); font-size: 14px; font-weight: 600;
+}
+
+/* Promo strip */
+.promoStrip {
+  display: flex; gap: 10px; overflow-x: auto;
+  padding: 20px 16px 0; scrollbar-width: none;
+}
+.promoStrip::-webkit-scrollbar { display: none; }
+.promoChip {
+  flex-shrink: 0; background: var(--primary-light);
+  border: 1px solid var(--border); border-radius: var(--r-full);
+  padding: 8px 16px; font-size: 12px; font-weight: 700;
+  color: var(--primary); white-space: nowrap;
+}

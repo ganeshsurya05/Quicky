@@ -1,0 +1,64 @@
+/* AuthPage.module.css */
+.page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #EFF6FF 0%, #DBEAFE 50%, #EFF6FF 100%);
+  display: flex; align-items: center; justify-content: center;
+  padding: 20px;
+}
+.card {
+  background: #fff; border-radius: var(--r-xl);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-lg);
+  padding: 40px 36px; width: 100%; max-width: 420px;
+  animation: scaleIn 0.35s ease;
+}
+.logoRow {
+  display: flex; align-items: center; gap: 8px; margin-bottom: 4px;
+}
+.logoIcon {
+  font-size: 28px; background: var(--primary); color: #fff;
+  width: 40px; height: 40px; border-radius: 12px;
+  display: flex; align-items: center; justify-content: center;
+}
+.logoText {
+  font-family: var(--font-display); font-size: 26px; font-weight: 800;
+  color: var(--primary); letter-spacing: -0.5px;
+}
+.tagline {
+  font-size: 11px; color: var(--text-3); font-weight: 600;
+  letter-spacing: 0.5px; margin-bottom: 24px;
+}
+.title {
+  font-family: var(--font-display); font-size: 22px; font-weight: 800;
+  color: var(--text); margin-bottom: 4px;
+}
+.sub { font-size: 14px; color: var(--text-2); margin-bottom: 28px; }
+
+.form { display: flex; flex-direction: column; gap: 16px; }
+.field { display: flex; flex-direction: column; gap: 6px; }
+.field label {
+  font-size: 13px; font-weight: 700; color: var(--text-2);
+  font-family: var(--font-display);
+}
+.submitBtn {
+  width: 100%; padding: 14px; font-size: 16px; margin-top: 4px;
+}
+
+.demo {
+  margin-top: 18px; padding: 12px 14px;
+  background: var(--primary-light); border-radius: var(--r-md);
+  display: flex; align-items: center; justify-content: space-between;
+  font-size: 12px; color: var(--text-2);
+}
+.demo button {
+  border: none; background: none; cursor: pointer;
+  color: var(--primary); font-weight: 700; font-size: 12px;
+  font-family: var(--font-body); text-decoration: underline;
+}
+
+.switchText {
+  text-align: center; margin-top: 20px;
+  font-size: 14px; color: var(--text-2);
+}
+.switchText a { color: var(--primary); font-weight: 700; text-decoration: none; }
+.switchText a:hover { text-decoration: underline; }

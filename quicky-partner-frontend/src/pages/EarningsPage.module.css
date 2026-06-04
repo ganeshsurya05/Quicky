@@ -1,0 +1,50 @@
+.earnings-page {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.period-tabs {
+  display: flex;
+  gap: 12px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.tab {
+  background: none;
+  border: none;
+  padding: 12px 20px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  color: #999;
+  border-bottom: 2px solid transparent;
+  transition: all 0.3s ease;
+}
+
+.tab.active {
+  color: #3b82f6;
+  border-bottom-color: #3b82f6;
+}
+
+.earnings-card {
+  text-align: center;
+  padding: 40px;
+}
+
+.earnings-card h2 {
+  font-size: 48px;
+  color: #10b981;
+  margin: 0;
+}
+
+.earnings-card p {
+  color: #999;
+  margin: 12px 0 0 0;
+}
+
+.loading {
+  text-align: center;
+  padding: 40px;
+  color: #999;
+}

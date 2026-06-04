@@ -1,0 +1,103 @@
+/* ProfilePage.module.css */
+.page { padding-bottom:30px; }
+
+.heroCard {
+  background:linear-gradient(135deg,#2563EB 0%,#60A5FA 100%);
+  padding:32px 20px 28px; text-align:center; color:#fff;
+  position:relative;
+}
+
+.avatarWrap { position:relative; display:inline-block; margin-bottom:14px; }
+.avatar {
+  width:80px; height:80px; border-radius:50%;
+  background:rgba(255,255,255,0.25); color:#fff;
+  font-family:var(--font-display); font-size:34px; font-weight:800;
+  display:flex; align-items:center; justify-content:center;
+  border:3px solid rgba(255,255,255,0.5);
+}
+.editAvatarBtn {
+  position:absolute; bottom:-2px; right:-2px;
+  width:26px; height:26px; border-radius:50%;
+  background:#fff; border:none; cursor:pointer;
+  font-size:13px; display:flex; align-items:center; justify-content:center;
+}
+
+.userName {
+  font-family:var(--font-display); font-size:22px; font-weight:800;
+  color:#fff; margin-bottom:4px;
+}
+.userPhone, .userEmail {
+  font-size:13px; color:rgba(255,255,255,0.8); font-weight:600;
+  margin-bottom:4px;
+}
+.editProfileBtn {
+  margin-top:12px; background:rgba(255,255,255,0.2); color:#fff;
+  border:1.5px solid rgba(255,255,255,0.4); border-radius:var(--r-md);
+  padding:8px 18px; font-size:13px; font-weight:700; cursor:pointer;
+  font-family:var(--font-display); transition:all 0.15s;
+}
+.editProfileBtn:hover { background:rgba(255,255,255,0.3); }
+
+/* Edit form */
+.editForm {
+  display:flex; flex-direction:column; gap:10px;
+  margin-top:14px; text-align:left;
+}
+.editInput {
+  background:rgba(255,255,255,0.15); border:1.5px solid rgba(255,255,255,0.4);
+  color:#fff; border-radius:var(--r-md); padding:10px 14px; font-size:14px;
+}
+.editInput::placeholder { color:rgba(255,255,255,0.6); }
+.editInput:focus { border-color:rgba(255,255,255,0.8); outline:none; }
+.editActions { display:flex; gap:10px; margin-top:4px; }
+
+/* Stats */
+.statsRow {
+  display:flex; margin:16px; gap:0;
+  background:#fff; border:1px solid var(--border); border-radius:var(--r-lg);
+  overflow:hidden;
+}
+.statItem {
+  flex:1; display:flex; flex-direction:column; align-items:center; gap:4px;
+  padding:16px 8px; border-right:1px solid var(--border);
+}
+.statItem:last-child { border-right:none; }
+.statIcon { font-size:22px; }
+.statVal  { font-family:var(--font-display); font-size:18px; font-weight:800; }
+.statLbl  { font-size:11px; color:var(--text-3); font-weight:600; }
+
+/* Menu */
+.menuCard {
+  margin:0 16px 16px; background:#fff;
+  border:1px solid var(--border); border-radius:var(--r-lg); overflow:hidden;
+}
+.menuItem {
+  display:flex; align-items:center; gap:12px;
+  width:100%; padding:14px 16px; border:none; background:none;
+  border-bottom:0.5px solid var(--border); cursor:pointer;
+  text-align:left; font-family:var(--font-body);
+  transition:background 0.15s;
+}
+.menuItem:last-child { border-bottom:none; }
+.menuItem:hover { background:var(--primary-light); }
+.menuIcon  { font-size:20px; flex-shrink:0; }
+.menuLabel { flex:1; font-size:14px; font-weight:600; color:var(--text); }
+.menuArrow { font-size:20px; color:var(--text-3); font-weight:300; }
+
+/* App info */
+.appInfo {
+  text-align:center; padding:12px 16px 20px;
+}
+.appLogo {
+  font-family:var(--font-display); font-size:18px;
+  font-weight:800; color:var(--primary); margin-bottom:4px;
+}
+.appVersion { font-size:11px; color:var(--text-3); }
+
+/* Logout */
+.logoutBtn {
+  width:100%; padding:14px; background:#fff;
+  border:1.5px solid var(--red); color:var(--red);
+  font-size:15px; font-weight:700;
+}
+.logoutBtn:hover { background:var(--red-light); }

@@ -1,0 +1,93 @@
+/* OrdersPage.module.css */
+.page { padding-bottom:20px; }
+
+.header {
+  padding:16px; border-bottom:1px solid var(--border);
+  background:#fff; position:sticky; top:60px; z-index:10;
+}
+.title { font-family:var(--font-display); font-size:20px; font-weight:800; }
+
+.tabs {
+  display:flex; gap:0; padding:12px 16px; overflow-x:auto;
+  scrollbar-width:none; background:#fff; border-bottom:1px solid var(--border);
+}
+.tabs::-webkit-scrollbar { display:none; }
+.tab {
+  flex-shrink:0; padding:8px 16px; border-radius:var(--r-full);
+  border:1.5px solid var(--border); background:#fff;
+  font-size:13px; font-weight:700; cursor:pointer;
+  color:var(--text-2); margin-right:8px; transition:all 0.18s;
+  font-family:var(--font-display);
+}
+.tab:hover { border-color:var(--primary); color:var(--primary); }
+.tabActive { background:var(--primary); color:#fff; border-color:var(--primary); }
+
+.list { padding:16px; display:flex; flex-direction:column; gap:12px; }
+.loadList { padding:16px; display:flex; flex-direction:column; gap:12px; }
+.skeletonCard {
+  background:#fff; border:1px solid var(--border);
+  border-radius:var(--r-lg); padding:16px;
+}
+
+.orderCard {
+  background:#fff; border:1px solid var(--border);
+  border-radius:var(--r-lg); overflow:hidden;
+  transition:box-shadow 0.2s, border-color 0.2s;
+}
+.orderCard:hover { box-shadow:var(--shadow-md); border-color:var(--border-2); }
+
+.cardHeader {
+  display:flex; justify-content:space-between; align-items:flex-start;
+  padding:14px 16px 8px;
+}
+.orderId {
+  font-family:var(--font-display); font-size:14px; font-weight:800; color:var(--primary);
+}
+.orderDate { font-size:11px; color:var(--text-3); font-weight:600; }
+
+.itemsPreview {
+  padding:0 16px 10px; font-size:13px; color:var(--text-2);
+  font-weight:600; line-height:1.4;
+}
+
+.cardFooter {
+  display:flex; justify-content:space-between; align-items:center;
+  padding:10px 16px; border-top:0.5px solid var(--border);
+  background:var(--bg);
+}
+.orderTotal {
+  font-family:var(--font-display); font-size:16px; font-weight:800;
+}
+.itemCount { font-size:12px; color:var(--text-3); }
+.cardActions { display:flex; gap:8px; }
+
+.trackBtn {
+  padding:7px 14px; background:var(--primary); color:#fff;
+  border:none; border-radius:var(--r-md);
+  font-size:13px; font-weight:700; cursor:pointer;
+  font-family:var(--font-display); transition:all 0.15s;
+}
+.trackBtn:hover { background:var(--primary-dark); }
+
+.reorderBtn {
+  padding:7px 14px; background:#fff; color:var(--text-2);
+  border:1.5px solid var(--border); border-radius:var(--r-md);
+  font-size:13px; font-weight:700; cursor:pointer;
+  font-family:var(--font-display); transition:all 0.15s;
+}
+.reorderBtn:hover { border-color:var(--primary); color:var(--primary); }
+
+.progressBar {
+  height:3px; background:var(--border);
+}
+.progressFill {
+  height:100%; background:var(--primary);
+  transition:width 0.6s ease; border-radius:2px;
+}
+
+.empty {
+  padding:60px 20px; text-align:center;
+  display:flex; flex-direction:column; align-items:center; gap:14px;
+}
+.empty span { font-size:56px; }
+.empty p { font-size:15px; font-weight:600; color:var(--text-2); }

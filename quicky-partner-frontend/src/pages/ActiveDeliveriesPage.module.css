@@ -1,0 +1,21 @@
+.active-deliveries-page {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.deliveries-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 16px;
+}
+
+.delivery-card {
+  padding: 16px;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 40px;
+  color: #999;
+}
